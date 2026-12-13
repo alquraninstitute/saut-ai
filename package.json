@@ -1,0 +1,1 @@
+{"description":"Saut AI Tool transcription server — MEEM ONLINE ACADEMY","engines":{"node":">=18"},"main":"server.js","name":"saut-ai-server","scripts":{"start":"node server.js","test":"node test/harness.js"},"version":"1.0.0"}
